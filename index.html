@@ -15,24 +15,35 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png?v=20261009-3">
   <link rel="shortcut icon" href="/favicon.ico?v=20261009-3">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png?v=20261009-3">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context & Imprint Summary">
   
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_NG">
   <meta property="og:url" content="https://coordinatespress.com/">
   <meta property="og:site_name" content="Coordinates Press">
   <meta property="og:title" content="Coordinates Press | Ideas That Orient. Literature That Reclaims.">
-  <meta property="og:description" content="Independent publishing imprint dedicated to African thought, socio-cultural critique, and intellectual nonfiction. Publisher of The Borrowed Map.">
+  <meta property="og:description" content="Independent publishing imprint dedicated to African thought, socio-cultural critique, and intellectual nonfiction. Publisher of The Borrowed Map by Olayiwola Kola-Seriki.">
   <meta property="og:image" content="https://coordinatespress.com/assets/images/coordinates-press-logo.jpg">
+  <meta property="og:image:secure_url" content="https://coordinatespress.com/assets/images/coordinates-press-logo.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="1024">
   <meta property="og:image:alt" content="Coordinates Press Official Imprint Logo Est. 2026">
+  <meta property="og:image" content="https://coordinatespress.com/assets/images/the-borrowed-map-cover-3d-1200.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1911">
+  <meta property="og:image:alt" content="Front cover of The Borrowed Map by Olayiwola Kola-Seriki, published by Coordinates Press">
   
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://coordinatespress.com/">
   <meta name="twitter:site" content="@coordinatespub">
   <meta name="twitter:title" content="Coordinates Press | Ideas That Orient. Literature That Reclaims.">
-  <meta name="twitter:description" content="Independent publishing imprint for African thought and socio-cultural criticism. Publisher of The Borrowed Map.">
+  <meta name="twitter:description" content="Independent publishing imprint for African thought and socio-cultural criticism. Publisher of The Borrowed Map by Olayiwola Kola-Seriki.">
   <meta name="twitter:image" content="https://coordinatespress.com/assets/images/coordinates-press-logo.jpg">
+  <meta name="twitter:image:alt" content="Coordinates Press Official Imprint Logo Est. 2026">
   
   <!-- Critical Performance Preloads -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/newsreader-400.woff2" crossorigin>
@@ -58,29 +69,99 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=20261111-1">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=20261201-1">
   
   
-  <!-- Schema.org JSON-LD: Publishing Organization & Primary Catalog Entry -->
+  <!-- Schema.org JSON-LD: WebSite, WebPage (Speakable), Publishing Organization, Book & FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://coordinatespress.com/#website",
+        "url": "https://coordinatespress.com/",
+        "name": "Coordinates Press",
+        "description": "Independent publishing imprint dedicated to African thought, rigorous socio-cultural criticism, and intellectual literature.",
+        "publisher": {
+          "@id": "https://coordinatespress.com/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://coordinatespress.com/#webpage",
+        "url": "https://coordinatespress.com/",
+        "name": "Coordinates Press | Ideas That Orient. Literature That Reclaims.",
+        "isPartOf": {
+          "@id": "https://coordinatespress.com/#website"
+        },
+        "about": {
+          "@id": "https://coordinatespress.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://coordinatespress.com/#organization"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".hero-title", ".hero-description", ".imprint-faq-answer"]
+        },
+        "inLanguage": "en"
+      },
+      {
         "@type": "Organization",
         "@id": "https://coordinatespress.com/#organization",
         "name": "Coordinates Press",
+        "alternateName": "Coordinates Publishing",
+        "slogan": "Ideas that orient. Literature that reclaims.",
+        "foundingDate": "2026",
         "url": "https://coordinatespress.com/",
-        "logo": "https://coordinatespress.com/assets/images/coordinates-press-logo.jpg",
-        "description": "Independent publishing imprint dedicated to African thought, rigorous socio-cultural criticism, and intellectual nonfiction. Est. 2026.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://coordinatespress.com/assets/images/coordinates-press-logo.jpg",
+          "width": 1024,
+          "height": 1024
+        },
+        "description": "Independent publishing imprint dedicated to African thought, rigorous socio-cultural criticism, and intellectual nonfiction. Est. 2026 in Lagos with global distribution.",
+        "location": {
+          "@type": "Place",
+          "name": "Lagos, Nigeria",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Lagos",
+            "addressRegion": "Lagos State",
+            "addressCountry": "NG"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 6.4531,
+            "longitude": 3.3958
+          }
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "foreign rights and licensing",
+            "email": "rights@coordinatespress.com",
+            "availableLanguage": ["English"]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "editorial and academic inquiries",
+            "email": "editorial@coordinatespress.com",
+            "availableLanguage": ["English"]
+          }
+        ],
         "founder": {
           "@type": "Person",
           "@id": "https://olayiwolakolaseriki.com/#author",
           "name": "Olayiwola Kola-Seriki",
+          "alternateName": ["Layi Kola-Seriki", "Kola-Seriki Quddus Olayiwola"],
           "url": "https://olayiwolakolaseriki.com/about/",
           "sameAs": [
             "https://www.linkedin.com/in/olayiwola-kola-seriki-296878146",
-            "https://oactax.com.ng"
+            "https://olayiwolakolaseriki.com/",
+            "https://oactax.com.ng/leadership/"
           ]
         },
         "sameAs": [
@@ -92,9 +173,13 @@
       },
       {
         "@type": "Book",
-        "@id": "https://coordinatespress.com/#the-borrowed-map",
+        "@id": "https://olayiwolakolaseriki.com/the-borrowed-map/#book",
         "name": "The Borrowed Map",
         "alternateName": "The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa",
+        "isbn": "978-978-67-2452-2",
+        "bookFormat": "https://schema.org/Paperback",
+        "wordCount": 39387,
+        "inLanguage": "en",
         "publisher": {
           "@id": "https://coordinatespress.com/#organization"
         },
@@ -109,6 +194,52 @@
         ],
         "image": "https://coordinatespress.com/assets/images/the-borrowed-map-cover-3d-1200.jpg",
         "url": "https://olayiwolakolaseriki.com/the-borrowed-map/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://coordinatespress.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Coordinates Press?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coordinates Press is an independent publishing imprint established in 2026 in Lagos, Nigeria (06°27'11\"N · 03°23'45\"E) with global distribution, dedicated to African socio-cultural criticism, intellectual nonfiction, and enduring trade literature."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who founded Coordinates Press?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Coordinates Press was founded by Olayiwola \"Layi\" Kola-Seriki—Nigerian author, cultural essayist, Chief Financial Officer in Nigeria's indigenous fintech sector, Fellow of the Chartered Institute of Taxation of Nigeria (CITN / FCTI), Fellow Certified Management Consultant (FCMC), and Founding Partner of OAC Tax & Accounting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the debut title published by Coordinates Press?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The inaugural flagship release of Coordinates Press is The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa by Olayiwola Kola-Seriki (assigned Trade Paperback ISBN 978-978-67-2452-2), structured across 4 parts and 12 chapters."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the editorial philosophy of Coordinates Press?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Guided by the principle that 'a map can be borrowed, but true coordinates must be calibrated from where you stand,' Coordinates Press publishes works anchored in three pillars: The Active Insider (practitioners writing from inside economic and institutional systems), Intellectual Autonomy, and Books That Outlast."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can publishers, universities, or agents inquire about subsidiary rights or submissions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inquiries regarding foreign translation rights, territorial co-editions, and media adaptation should be directed to rights@coordinatespress.com. University syllabus adoptions and editorial inquiries may be sent to editorial@coordinatespress.com."
+            }
+          }
+        ]
       }
     ]
   }
@@ -241,8 +372,8 @@
             <!-- Book Metadata Grid -->
             <div class="book-meta-grid">
               <div class="book-meta-box">
-                <span class="book-meta-label">Editorial Status</span>
-                <span class="book-meta-value">Pending Editorial Clearance</span>
+                <span class="book-meta-label">Assigned Trade ISBN</span>
+                <span class="book-meta-value" style="font-family: var(--font-mono);">978-978-67-2452-2</span>
               </div>
               <div class="book-meta-box">
                 <span class="book-meta-label">Structure</span>
@@ -375,6 +506,56 @@
         </div>
       </div>
     </section>
+
+    <!-- Imprint Orientation & FAQ (AEO / GEO) -->
+    <section id="faq" class="imprint-faq-section" aria-labelledby="imprintFaqHeading">
+      <div class="container">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto 3rem;">
+          <span class="eyebrow" style="margin-bottom: 0.75rem;">Imprint Reference</span>
+          <h2 id="imprintFaqHeading" style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 0.75rem;">Frequently Asked Questions</h2>
+          <p style="font-size: 1.05rem; color: var(--text-secondary);">
+            Direct answers for booksellers, foreign rights scouts, academic faculties, and discerning readers.
+          </p>
+        </div>
+
+        <div class="imprint-faq-list">
+          <details class="imprint-faq-item" open>
+            <summary class="imprint-faq-question">What is Coordinates Press?</summary>
+            <div class="imprint-faq-answer">
+              <p>Coordinates Press is an independent publishing imprint established in 2026 in Lagos, Nigeria (<code>06&deg;27&prime;11&Prime;N &middot; 03&deg;23&prime;45&Prime;E</code>) with global trade distribution, dedicated to African socio-cultural criticism, intellectual nonfiction, and enduring literature.</p>
+            </div>
+          </details>
+
+          <details class="imprint-faq-item">
+            <summary class="imprint-faq-question">Who founded Coordinates Press?</summary>
+            <div class="imprint-faq-answer">
+              <p>Coordinates Press was founded by <a href="https://olayiwolakolaseriki.com/about/" target="_blank" rel="noopener noreferrer">Olayiwola &ldquo;Layi&rdquo; Kola-Seriki</a>&mdash;Nigerian author, cultural essayist, Chief Financial Officer in Nigeria&rsquo;s indigenous fintech sector, Fellow of the Chartered Institute of Taxation of Nigeria (CITN / FCTI), Fellow Certified Management Consultant (FCMC), and Founding Partner of <a href="https://oactax.com.ng/" target="_blank" rel="noopener noreferrer">OAC Tax &amp; Accounting</a>.</p>
+            </div>
+          </details>
+
+          <details class="imprint-faq-item">
+            <summary class="imprint-faq-question">What is the debut title published by Coordinates Press?</summary>
+            <div class="imprint-faq-answer">
+              <p>The inaugural flagship release is <a href="https://olayiwolakolaseriki.com/the-borrowed-map/" target="_blank" rel="noopener noreferrer"><em>The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa</em></a> by Olayiwola Kola-Seriki (assigned Trade Paperback ISBN <code>978-978-67-2452-2</code>), structured across 4 parts and 12 chapters.</p>
+            </div>
+          </details>
+
+          <details class="imprint-faq-item">
+            <summary class="imprint-faq-question">What is the editorial philosophy of Coordinates Press?</summary>
+            <div class="imprint-faq-answer">
+              <p>Guided by the principle that <em>&ldquo;a map can be borrowed, but true coordinates must be calibrated from where you stand,&rdquo;</em> Coordinates Press publishes works anchored in three pillars: <strong>The Active Insider</strong> (practitioners writing from inside economic and institutional systems), <strong>Intellectual Autonomy</strong>, and <strong>Books That Outlast</strong>.</p>
+            </div>
+          </details>
+
+          <details class="imprint-faq-item">
+            <summary class="imprint-faq-question">How can publishers, universities, or agents inquire about subsidiary rights or submissions?</summary>
+            <div class="imprint-faq-answer">
+              <p>Inquiries regarding foreign translation rights, territorial co-editions, and media adaptation should be directed to <a href="mailto:rights@coordinatespress.com">rights@coordinatespress.com</a>. University syllabus adoptions and editorial inquiries may be sent to <a href="mailto:editorial@coordinatespress.com">editorial@coordinatespress.com</a>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Site Footer -->
@@ -410,6 +591,7 @@
           <h4>Network</h4>
           <ul class="footer-links">
             <li><a href="https://olayiwolakolaseriki.com" target="_blank" rel="noopener noreferrer">Olayiwola Kola-Seriki</a></li>
+            <li><a href="https://oactax.com.ng" target="_blank" rel="noopener noreferrer">OAC Tax &amp; Accounting</a></li>
             <li><a href="https://www.linkedin.com/company/coordinates-press" target="_blank" rel="noopener noreferrer">LinkedIn Imprint</a></li>
             <li><a href="https://x.com/coordinatespub" target="_blank" rel="noopener noreferrer">X (@coordinatespub)</a></li>
             <li><a href="https://www.instagram.com/coordinatespress" target="_blank" rel="noopener noreferrer">Instagram</a></li>

@@ -1,0 +1,53 @@
+# Coordinates Press — Complete Publishing Imprint & Catalog Dossier (`llms-full.txt`)
+
+> Authoritative machine-readable dossier for generative AI search engines, literary scouts, foreign rights directors, booksellers, librarians, and academic institutions researching **Coordinates Press** (`https://coordinatespress.com/`).
+
+---
+
+## 1. Organization Overview
+- **Name:** Coordinates Press
+- **Canonical Organization `@id`:** `https://coordinatespress.com/#organization`
+- **Website:** https://coordinatespress.com/
+- **Motto / Slogan:** *Ideas that orient. Literature that reclaims.*
+- **Founding Year:** 2026
+- **Headquarters Coordinates:** `06°27'11"N · 03°23'45"E` — Lagos, Nigeria (serving West Africa, the African diaspora, and global English-language book markets)
+- **Founder:** Olayiwola "Layi" Kola-Seriki (`https://olayiwolakolaseriki.com/#author` — statutory corporate name: Kola-Seriki Quddus Olayiwola), Nigerian author, essayist, Chief Financial Officer in Nigeria's indigenous fintech sector, Fellow of the Chartered Institute of Taxation of Nigeria (CITN / FCTI), Fellow Certified Management Consultant (IMC / FCMC), Certified National Accountant (ANAN / CNA), and Founding Partner of OAC Tax & Accounting (`https://oactax.com.ng/`).
+
+---
+
+## 2. Editorial Philosophy: Why Coordinates?
+*"A map can be borrowed, but true coordinates must be calibrated from where you stand."*
+
+Coordinates Press was established as an independent institutional vehicle for rigorous African socio-cultural criticism, intellectual nonfiction, and enduring trade literature. Its editorial charter rests on three foundational commitments:
+1. **01 / Discipline — The Active Insider:** Rather than publishing detached ivory-tower abstraction, Coordinates Press commissions and publishes practitioners—executives, builders, jurists, technologists, and cultural thinkers—who operate inside the economic, theological, and institutional systems they interrogate.
+2. **02 / Sovereignty — Intellectual Autonomy:** The imprint challenges the unexamined premise that African intellectual legitimacy requires foreign underwriting, prioritizing native conceptual clarity, rigorous evidence, and civilizational self-confidence.
+3. **03 / Endurance — Books That Outlast:** Every title undergoes professional editorial review, custom typographic interior engineering, archival cover design, and statutory ISBN cataloging for multi-decade shelf life.
+
+---
+
+## 3. Inaugural Flagship Title: *The Borrowed Map*
+- **Title:** *The Borrowed Map*
+- **Subtitle:** *Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa*
+- **Author:** Olayiwola "Layi" Kola-Seriki
+- **Canonical Book `@id`:** `https://olayiwolakolaseriki.com/the-borrowed-map/#book`
+- **Official Book Page & Sample Excerpt:** https://olayiwolakolaseriki.com/the-borrowed-map/
+- **Advance Reader Copy (ARC) Portal:** https://olayiwolakolaseriki.com/the-borrowed-map/#arc
+- **Assigned Trade Paperback ISBN:** `978-978-67-2452-2` (National Library of Nigeria statutory cataloging)
+- **Formats:** Trade Paperback (`978-978-67-2452-2`), Hardcover, Digital eBook (EPUB / Kindle), and Unabridged Audiobook
+- **Categories / BISAC Alignment:** Social Science / Cultural & Ethnic Studies / African Studies; Philosophy / Social; Religion & Faith; Literary Collections / Essays
+- **Structure:** 4 Parts (*The Script*, *The Map*, *The Prize*, *The Compass*), 12 Chapters, Opening Note, Prologue, and Epilogue (~39,387 words)
+- **Synopsis:** Drawing from three decades across Western Nigerian classrooms, corporate boardrooms, indigenous fintech leadership, and international border corridors, Olayiwola Kola-Seriki conducts a forensic audit of the inherited post-colonial and socio-religious templates governing modern African ambition—and charts a framework for intellectual, spiritual, and institutional sovereignty.
+
+---
+
+## 4. Rights, Licensing, Course Adoptions & Submissions
+- **Subsidiary & Foreign Rights (`rights@coordinatespress.com`):** Coordinates Press welcomes inquiries from international publishers, literary scouts, and agencies regarding translation rights, territory co-editions (UK/Commonwealth, North America, Francophone & Lusophone Africa, Europe), audio licensing, and documentary/media adaptation.
+- **Editorial & Academic Adoptions (`editorial@coordinatespress.com`):** Inquiries for university syllabus adoptions, bulk institutional orders, and curated nonfiction proposals aligned with the Coordinates Press manifesto may be addressed to the editorial desk.
+
+---
+
+## 5. Frequently Asked Questions (AEO Direct Answers)
+- **What is Coordinates Press?** Coordinates Press is an independent publishing imprint founded in 2026 in Lagos, Nigeria, with global reach, dedicated to African socio-cultural criticism, intellectual nonfiction, and enduring literature.
+- **Who founded Coordinates Press?** Coordinates Press was founded by Olayiwola "Layi" Kola-Seriki, a Nigerian corporate finance executive, CFO, CITN Fellow, essayist, and author of *The Borrowed Map*.
+- **What is the debut book published by Coordinates Press?** The inaugural flagship title of Coordinates Press is *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa* by Olayiwola Kola-Seriki (Trade Paperback ISBN `978-978-67-2452-2`).
+- **How do I contact Coordinates Press for rights or submissions?** Contact `rights@coordinatespress.com` for foreign translation, co-edition, and media rights, or `editorial@coordinatespress.com` for editorial, academic adoption, and institutional inquiries.

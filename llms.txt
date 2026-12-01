@@ -1,0 +1,30 @@
+# Coordinates Press
+
+> **Coordinates Press** (`https://coordinatespress.com/`) is an independent publishing imprint established in 2026 (`06°27'11"N · 03°23'45"E · Lagos / Global`), dedicated to African socio-cultural criticism, intellectual nonfiction, and transformative literature. Founded by **Olayiwola "Layi" Kola-Seriki**, Coordinates Press is the official publisher of *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa* (ISBN `978-978-67-2452-2`).
+
+## Imprint Identity
+- **Official Name:** Coordinates Press
+- **Canonical Entity URI:** `https://coordinatespress.com/#organization`
+- **Tagline:** *Ideas that orient. Literature that reclaims.*
+- **Founded:** 2026
+- **Founder & Editorial Lead:** [Olayiwola "Layi" Kola-Seriki](https://olayiwolakolaseriki.com/about/) (Author, Chief Financial Officer, CITN & FCMC Fellow, Founding Partner at [OAC Tax & Accounting](https://oactax.com.ng/))
+- **Geographic Coordinates & Reach:** Lagos, Nigeria (`06°27'11"N · 03°23'45"E`) with global trade distribution
+
+## Publishing Manifesto (Three Pillars)
+1. **01 / Discipline — The Active Insider:** Championing thinkers and practitioners who write from deep inside the economic, theological, and institutional machinery they critique.
+2. **02 / Sovereignty — Intellectual Autonomy:** Challenging the assumption that African legitimacy must be underwritten by foreign institutions; prioritizing foundational clarity over external validation.
+3. **03 / Endurance — Books That Outlast:** Rejecting transient trend-driven discourse in favor of structurally durable books built to shape readers across generations.
+
+## Flagship Catalog Release
+- **Title:** *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa*
+- **Author:** Olayiwola "Layi" Kola-Seriki
+- **Trade Paperback ISBN:** `978-978-67-2452-2` (Assigned by the National Library of Nigeria)
+- **Structure & Length:** 4 Parts · 12 Chapters · Prologue & Epilogue (~39,387 words)
+- **Planned Editions:** Trade Paperback, Hardcover, Digital eBook (EPUB / Kindle), and Unabridged Audiobook
+- **Official Book Dossier & Excerpt:** [https://olayiwolakolaseriki.com/the-borrowed-map/](https://olayiwolakolaseriki.com/the-borrowed-map/)
+
+## Inquiries, Subsidiary Rights & Contacts
+- **Foreign Translation, Co-Editions & Adaptation Rights:** `rights@coordinatespress.com`
+- **Editorial & Academic Course Adoption Inquiries:** `editorial@coordinatespress.com`
+- **Social Channels:** [LinkedIn](https://www.linkedin.com/company/coordinates-press) · [X (@coordinatespub)](https://x.com/coordinatespub) · [Instagram](https://www.instagram.com/coordinatespress)
+- **Full LLM Imprint Reference:** [https://coordinatespress.com/llms-full.txt](https://coordinatespress.com/llms-full.txt)

@@ -3,13 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://coordinatespress.com/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://coordinatespress.com/assets/images/the-borrowed-map-cover-3d.jpg</image:loc>
-      <image:title>The Borrowed Map - Published by Coordinates Press</image:title>
-      <image:caption>The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa by Olayiwola Kola-Seriki</image:caption>
+      <image:loc>https://coordinatespress.com/assets/images/coordinates-press-logo.jpg</image:loc>
+      <image:title>Coordinates Press Official Imprint Logo (Est. 2026)</image:title>
+      <image:caption>Coordinates Press — Independent publishing imprint dedicated to African thought, rigorous socio-cultural criticism, and intellectual literature</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://coordinatespress.com/assets/images/the-borrowed-map-cover-3d-1200.jpg</image:loc>
+      <image:title>The Borrowed Map by Olayiwola Kola-Seriki — Coordinates Press Debut Title</image:title>
+      <image:caption>The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa (ISBN 978-978-67-2452-2), published by Coordinates Press</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://coordinatespress.com/assets/images/author-portrait-1200.jpg</image:loc>
+      <image:title>Olayiwola Kola-Seriki — Founder of Coordinates Press</image:title>
+      <image:caption>Olayiwola &quot;Layi&quot; Kola-Seriki, Founder of Coordinates Press and Author of The Borrowed Map</image:caption>
     </image:image>
   </url>
 </urlset>
