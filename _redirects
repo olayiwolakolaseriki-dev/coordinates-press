@@ -3,3 +3,13 @@
 https://www.coordinatespress.com/* https://coordinatespress.com/:splat 301
 http://www.coordinatespress.com/* https://coordinatespress.com/:splat 301
 http://coordinatespress.com/* https://coordinatespress.com/:splat 301
+
+# Friendly Catalog & Imprint Route Aliases
+/catalog /books/the-borrowed-map/ 301
+/catalog/ /books/the-borrowed-map/ 301
+/the-borrowed-map /books/the-borrowed-map/ 301
+/the-borrowed-map/ /books/the-borrowed-map/ 301
+/manifesto /about/ 301
+/manifesto/ /about/ 301
+/submissions /rights/ 301
+/submissions/ /rights/ 301

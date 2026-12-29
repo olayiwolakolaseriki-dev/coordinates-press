@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Coordinates Press — Trade Catalog &amp; Imprint Dispatches</title>
+    <link>https://coordinatespress.com/</link>
+    <description>Official catalog announcements and editorial dispatches from Coordinates Press (BN: 9940032), independent publishing imprint dedicated to African socio-cultural criticism and intellectual literature.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <atom:link href="https://coordinatespress.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Catalog Release CP-001: The Borrowed Map by Olayiwola Kola-Seriki (ISBN 978-978-67-2452-2)</title>
+      <link>https://coordinatespress.com/books/the-borrowed-map/</link>
+      <guid>https://coordinatespress.com/books/the-borrowed-map/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Complete trade catalog specifications, 4-part / 12-chapter table of contents, BISAC classifications, and foreign rights details for The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa.</description>
+    </item>
+  </channel>
+</rss>
