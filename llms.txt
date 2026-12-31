@@ -19,9 +19,10 @@
 ## Flagship Catalog Release
 - **Title:** *The Borrowed Map: Navigating Faith, Ambition, and the Foreign Scripts of Modern Africa*
 - **Author:** Olayiwola "Layi" Kola-Seriki (statutory name: Kola-Seriki Quddus Olayiwola)
+- **Edition & Copyright:** First Edition, 2027 (`Copyright © 2027 Olayiwola Kola-Seriki`)
 - **Trade Paperback ISBN:** `978-978-67-2452-2` (Assigned by the National Library of Nigeria)
-- **Physical Trade Specs:** `6.0" × 9.0"` (`152.4 × 228.6 mm`) · `~256 pages` · `80–90 gsm` natural cream uncoated bookwove
-- **Structure & Length:** 4 Parts (*The Script*, *The Map*, *The Prize*, *The Compass*) · 12 Chapters · 13 Analytical Frameworks · Prologue, Epilogue & Appendix (~39,387 words)
+- **Physical Trade Specs:** `6.0" × 9.0"` (`152.4 × 228.6 mm`) · `200 pages` · `80–90 gsm` natural cream uncoated bookwove
+- **Structure & Length:** 4 Parts (*The Script*, *The Map*, *The Prize*, *The Compass*) · 12 Chapters · 14 Analytical Frameworks · Prologue, Epilogue (*Walking on Uncharted Ground*) & 45 Source Notes (~45,400 words)
 - **BISAC Classifications:** `SOC002010` (African Studies) · `PHI034000` (Social Philosophy) · `REL033000` (Religion & Faith) · `LIT014000` (Literary Collections / Essays)
 - **Editions:** Trade Paperback (`978-978-67-2452-2`), Cloth Hardcover, Digital eBook (EPUB / Kindle), and Unabridged Author-Narrated Audiobook
 
@@ -32,7 +33,7 @@
 - [Subsidiary Rights, University Adoptions & Submissions](https://coordinatespress.com/rights/)
 - [Catalog RSS 2.0 Feed](https://coordinatespress.com/feed.xml)
 - [Author Book Dossier & ARC Desk](https://olayiwolakolaseriki.com/the-borrowed-map/)
-- [Read the Prologue Excerpt (*The Traveler at Terminal 2E*)](https://olayiwolakolaseriki.com/the-borrowed-map/excerpt/)
+- [Read the Prologue Excerpt (*The Traveller at Terminal 2E*)](https://olayiwolakolaseriki.com/the-borrowed-map/excerpt/)
 - [Author Press & Media Kit](https://olayiwolakolaseriki.com/press/)
 
 ## Inquiries, Subsidiary Rights & Contacts
